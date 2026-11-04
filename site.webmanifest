@@ -1,0 +1,20 @@
+{
+ "name": "Royal Palm Beach 24/7 Plumbing",
+ "short_name": "RPB 24/7 Plumbing",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#ffffff",
+ "theme_color": "#7A1F35",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
